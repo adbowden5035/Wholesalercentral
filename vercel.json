@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/deal-hunter/cron",
+      "schedule": "0 */3 * * *"
+    }
+  ]
+}
